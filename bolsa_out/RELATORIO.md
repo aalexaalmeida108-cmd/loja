@@ -1,17 +1,16 @@
-📈 Maiores Altas da Bolsa - 03/12/2026 13:00
+📈 Maiores Altas da Bolsa - 04/12/2026 05:51
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| ANT | Anthropic, PBC | 121.35 | +8.56% |
-| SNDK | Sandisk Corporation | 98.54 | +9.40% |
-| IONQ | IonQ, Inc. | 33.93 | +17.85% |
-| IREN | IREN Limited | 16.74 | +2.95% |
-| INTC | Intel Corporation | 62.90 | +3.97% |
-| RGTI | Rigetti Computing, Inc. | 11.89 | +14.77% |
-| QBTS | D-Wave Quantum Inc. | 10.80 | +15.09% |
-| SPCX | Space Exploration Technologies Corp. | 139.99 | +0.09% |
+| ANT | Anthropic, PBC | 121.04 | +4.26% |
+| SNDK | Sandisk Corporation | 101.12 | +5.32% |
+| IONQ | IonQ, Inc. | 34.64 | +11.71% |
+| RGTI | Rigetti Computing, Inc. | 11.28 | +8.88% |
+| NIO | NIO Inc. | 2.53 | +0.40% |
+| QBTS | D-Wave Quantum Inc. | 9.99 | +6.50% |
+| T | AT&T Inc. | 23.10 | +0.22% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
