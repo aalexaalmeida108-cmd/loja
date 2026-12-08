@@ -1,16 +1,16 @@
-📈 Maiores Altas da Bolsa - 04/12/2026 18:34
+📈 Maiores Altas da Bolsa - 07/12/2026 23:45
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| ANT | Anthropic, PBC | 125.00 | +3.27% |
-| SNDK | Sandisk Corporation | 102.08 | +0.95% |
-| F | Ford Motor Company | 11.94 | +5.48% |
-| HL | Hecla Mining Company | 13.00 | +0.85% |
-| CDE | Coeur Mining, Inc. | 13.38 | +1.98% |
-| RKT | Rocket Companies, Inc. | 15.20 | +2.01% |
-| S | SentinelOne, Inc. | 32.02 | +20.47% |
+| F | Ford Motor Company | 12.11 | +0.92% |
+| NU | Nu Holdings Ltd. | 12.08 | +0.75% |
+| HL | Hecla Mining Company | 13.20 | +1.54% |
+| CMCSA | Comcast Corporation | 25.24 | +3.23% |
+| IONQ | IonQ, Inc. | 31.48 | +1.58% |
+| MSTR | Strategy Inc | 64.50 | +0.16% |
+| CDE | Coeur Mining, Inc. | 13.56 | +1.35% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
