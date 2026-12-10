@@ -1,17 +1,17 @@
-📈 Maiores Altas da Bolsa - 08/12/2026 21:15
+📈 Maiores Altas da Bolsa - 10/12/2026 00:53
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| SOFI | SoFi Technologies, Inc. | 12.99 | +2.40% |
-| SPCX | Space Exploration Technologies Corp. | 133.70 | +4.29% |
-| GRAB | Grab Holdings Limited | 2.79 | +0.36% |
-| NU | Nu Holdings Ltd. | 12.33 | +2.06% |
-| CMCSA | Comcast Corporation | 27.32 | +8.59% |
-| NOK | Nokia Oyj | 7.81 | +0.77% |
-| PATH | UiPath, Inc. | 10.35 | +0.29% |
-| AAPL | Apple Inc. | 352.70 | +0.93% |
+| NVDA | NVIDIA Corporation | 132.82 | +2.12% |
+| NU | Nu Holdings Ltd. | 13.03 | +7.83% |
+| SNDK | Sandisk Corporation | 93.42 | +1.95% |
+| SPCX | Space Exploration Technologies Corp. | 137.15 | +1.50% |
+| AAL | American Airlines Group Inc. | 12.10 | +3.90% |
+| SOFI | SoFi Technologies, Inc. | 13.33 | +0.99% |
+| ANT | Anthropic, PBC | 118.47 | +1.39% |
+| INTC | Intel Corporation | 57.55 | +1.61% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
