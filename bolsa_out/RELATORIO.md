@@ -1,17 +1,13 @@
-📈 Maiores Altas da Bolsa - 10/12/2026 01:25
+📈 Maiores Altas da Bolsa - 11/12/2026 03:21
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| NVDA | NVIDIA Corporation | 132.82 | +2.59% |
-| NU | Nu Holdings Ltd. | 13.03 | +8.16% |
-| SNDK | Sandisk Corporation | 93.42 | +2.06% |
-| SPCX | Space Exploration Technologies Corp. | 137.98 | +1.61% |
-| ANT | Anthropic, PBC | 118.47 | +1.88% |
-| AAL | American Airlines Group Inc. | 12.10 | +3.90% |
-| SOFI | SoFi Technologies, Inc. | 13.33 | +0.99% |
-| INTC | Intel Corporation | 57.55 | +2.17% |
+| NIO | NIO Inc. | 2.48 | +11.26% |
+| AVGO | Broadcom Inc. | 317.00 | +0.20% |
+| AGNC | AGNC Investment Corp. | 7.95 | +2.19% |
+| RIVN | Rivian Automotive, Inc. | 10.89 | +0.74% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
