@@ -1,4 +1,4 @@
-📈 Maiores Altas da Bolsa - 12/12/2026 03:19
+📈 Maiores Altas da Bolsa - 12/12/2026 03:41
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
