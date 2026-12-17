@@ -1,17 +1,17 @@
-📈 Maiores Altas da Bolsa - 16/12/2026 18:53
+📈 Maiores Altas da Bolsa - 17/12/2026 15:12
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| NVDA | NVIDIA Corporation | 123.48 | +3.58% |
-| ANT | Anthropic, PBC | 132.99 | +2.92% |
-| SNDK | Sandisk Corporation | 92.58 | +12.56% |
-| INTC | Intel Corporation | 54.00 | +5.22% |
-| IREN | IREN Limited | 12.29 | +3.80% |
-| CRWV | CoreWeave, Inc. | 47.01 | +13.99% |
-| NOK | Nokia Oyj | 7.71 | +3.49% |
-| BAC | Bank of America Corporation | 44.87 | +1.49% |
+| NVDA | NVIDIA Corporation | 136.99 | +11.13% |
+| ANT | Anthropic, PBC | 136.10 | +3.58% |
+| SNDK | Sandisk Corporation | 97.43 | +5.90% |
+| IREN | IREN Limited | 13.39 | +8.95% |
+| SPCX | Space Exploration Technologies Corp. | 150.30 | +2.10% |
+| CIFR | Cipher Digital Inc. | 7.36 | +11.76% |
+| INTC | Intel Corporation | 57.83 | +7.80% |
+| CRWV | CoreWeave, Inc. | 50.89 | +7.91% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
