@@ -1,17 +1,17 @@
-📈 Maiores Altas da Bolsa - 18/12/2026 19:18
+📈 Maiores Altas da Bolsa - 21/12/2026 18:25
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| SPCX | Space Exploration Technologies Corp. | 154.31 | +1.25% |
-| NVDA | NVIDIA Corporation | 140.91 | +2.28% |
-| ANT | Anthropic, PBC | 155.16 | +12.84% |
-| CRWV | CoreWeave, Inc. | 55.92 | +8.36% |
-| RIG | Transocean Ltd. | 4.93 | +5.53% |
-| NFLX | Netflix, Inc. | 61.41 | +1.53% |
-| T | AT&T Inc. | 23.53 | +3.38% |
-| BAC | Bank of America Corporation | 46.66 | +1.19% |
+| NVDA | NVIDIA Corporation | 141.58 | +0.25% |
+| INTC | Intel Corporation | 58.88 | +0.14% |
+| ONDS | Ondas Inc. | 5.17 | +10.47% |
+| F | Ford Motor Company | 12.47 | +5.14% |
+| STLA | Stellantis N.V. | 3.09 | +7.67% |
+| ASTS | AST SpaceMobile, Inc. | 32.89 | +16.96% |
+| NIO | NIO Inc. | 2.76 | +3.37% |
+| RIVN | Rivian Automotive, Inc. | 13.80 | +9.79% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
