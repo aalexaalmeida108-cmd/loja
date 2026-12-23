@@ -1,17 +1,17 @@
-📈 Maiores Altas da Bolsa - 22/12/2026 21:39
+📈 Maiores Altas da Bolsa - 23/12/2026 16:27
 Fonte: Investing.com (Brasil)
 
 🌍 Yahoo (mundial) top altas
 | Símbolo | Nome | Preço | Var% |
 |---------|------|-------|------|
-| GRAB | Grab Holdings Limited | 2.70 | +0.39% |
-| SPCX | Space Exploration Technologies Corp. | 152.00 | +0.15% |
-| USAR | USA Rare Earth, Inc. | 5.59 | +7.52% |
-| NU | Nu Holdings Ltd. | 13.10 | +1.79% |
-| F | Ford Motor Company | 12.53 | +0.28% |
-| BMNR | Bitmine Immersion Technologies, Inc. | 12.89 | +1.26% |
-| AMZN | Amazon.com, Inc. | 273.38 | +1.39% |
-| T | AT&T Inc. | 23.90 | +1.40% |
+| NVDA | NVIDIA Corporation | 138.57 | +2.70% |
+| ANT | Anthropic, PBC | 151.83 | +10.14% |
+| USAR | USA Rare Earth, Inc. | 6.85 | +22.79% |
+| SPCX | Space Exploration Technologies Corp. | 155.93 | +3.71% |
+| SNDK | Sandisk Corporation | 86.39 | +0.06% |
+| IREN | IREN Limited | 12.50 | +1.27% |
+| STLA | Stellantis N.V. | 3.16 | +3.44% |
+| MP | MP Materials Corp. | 45.10 | +10.46% |
 
 ---
 Gerado automaticamente. Valores podem ter atraso.
